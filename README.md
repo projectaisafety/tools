@@ -1,6 +1,6 @@
 # projectaisafety tools
 
-Two small, open-source command-line tools for **[projectaisafety.com](https://projectaisafety.com)**,
+Two small, open-source command-line tools for **[free AI safety testing tool](https://projectaisafety.com)**,
 which attacks AI chatbots, agents and models with real jailbreak, prompt-injection and data-leak
 tests, and signs the results.
 
@@ -11,7 +11,7 @@ tests, and signs the results.
 
 ![A real signed test report, with the name of the model tested hidden](docs/report.jpg)
 
-Don't have an API key handy? Try the [free demo](https://projectaisafety.com/static/dashboard.html?demo)
+Don't have an API key handy? Try the [free hands-on chatbot hacking demo](https://projectaisafety.com/demo)
 first, which tests our **deliberately vulnerable** demo bot. It is built to fail, so its report shows
 failures on purpose.
 
@@ -39,7 +39,7 @@ Offline, with no network at all: pass a copy of the key you saved earlier with `
 
 The two files in [`examples/`](examples) are real signed runs, one passed and one failed, the same
 sample reports shown on the website. You can also verify in the browser at
-[projectaisafety.com/verify](https://projectaisafety.com/verify).
+[verify a signed AI red-team report](https://projectaisafety.com/verify).
 
 ## Test from CI
 
@@ -90,10 +90,11 @@ complete.
 
 ## Links
 
-- Website and free dashboard: [projectaisafety.com](https://projectaisafety.com)
-- Test suites, with every prompt and pass rule: [projectaisafety.com/ai-testing/baseline](https://projectaisafety.com/ai-testing/baseline)
-- Done-for-you testing and the self-hosted edition: [projectaisafety.com/services](https://projectaisafety.com/services)
+- Website and free dashboard: [AI Safety tests for EU AI act, OWASP LLM Top 10, NIST AI RMF 1.0, ISO/IEC 42001](https://projectaisafety.com)
+- Test suites, with every prompt and pass rule: [baseline jailbreak and prompt-injection test suite](https://projectaisafety.com/ai-testing/baseline)
+- Done-for-you testing and the self-hosted edition: [AI red-teaming and fix-and-retest services](https://projectaisafety.com/services)
 - Security issues: see [SECURITY.md](SECURITY.md)
+- - [EU AI Act testing](https://projectaisafety.com/ai-testing/eu-ai-act) · [OWASP Top 10 for LLMs testing](https://projectaisafety.com/ai-testing/owasp-llm-top-10)
 
 ## Licence
 
